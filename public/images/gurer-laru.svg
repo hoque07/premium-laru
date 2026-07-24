@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="খেজুরের গুড়ের লারু">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5f2915"/><stop offset="1" stop-color="#c56e25"/></linearGradient>
+      <radialGradient id="ballA" cx="35%" cy="25%"><stop stop-color="#c87327"/><stop offset="1" stop-color="#6f2a13"/></radialGradient>
+      <radialGradient id="ballB" cx="30%" cy="20%"><stop stop-color="#e39b42"/><stop offset="1" stop-color="#6f2a13"/></radialGradient>
+      <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#2c160c" flood-opacity=".22"/></filter>
+      <filter id="blur"><feGaussianBlur stdDeviation="26"/></filter>
+    </defs>
+    <rect width="640" height="480" rx="42" fill="url(#bg)"/>
+    <circle cx="525" cy="92" r="82" fill="#fff2c9" opacity=".2" filter="url(#blur)"/>
+    <circle cx="118" cy="88" r="58" fill="#fff" opacity=".12"/>
+    <path d="M74 302 Q320 420 566 302 L530 444 H108Z" fill="#fffaf2" opacity=".95"/>
+    <path d="M82 310 Q320 390 558 310" fill="none" stroke="#e9d6ba" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="178" cy="215" r="76" fill="url(#ballA)" filter="url(#shadow)"/><circle cx="322" cy="196" r="84" fill="url(#ballB)" filter="url(#shadow)"/><circle cx="437" cy="244" r="72" fill="url(#ballA)" filter="url(#shadow)"/><circle cx="249" cy="315" r="86" fill="url(#ballB)" filter="url(#shadow)"/><circle cx="381" cy="340" r="92" fill="url(#ballA)" filter="url(#shadow)"/><circle cx="145" cy="347" r="70" fill="url(#ballB)" filter="url(#shadow)"/><circle cx="495" cy="366" r="64" fill="url(#ballA)" filter="url(#shadow)"/>
+    <g fill="#fff4d3" opacity=".55"><circle cx="82" cy="97" r="4"/><circle cx="111" cy="123" r="3"/><circle cx="545" cy="118" r="5"/><circle cx="573" cy="149" r="3"/></g>
+    </svg>
